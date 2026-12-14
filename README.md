@@ -32,27 +32,27 @@ The user only uploads a file and asks in plain English. The agents do the techni
 
 ## Tech Stack
 
-- **Python** — main programming language
-- **LLM (Large Language Model)** — the AI model that understands the question and plans the work
-- **LangGraph** — connects the agents in order and passes work between them (multi-agent orchestration)
-- **pandas** — Python library for working with table data
-- **SQL** — language used to query the data
-- **Plotly** — creates charts
-- **Streamlit** — the web screen where the user uploads a file and asks a question
-- **FastAPI (Fast Application Programming Interface)** — exposes the system as an API (Application Programming Interface)
+- **Python** - main programming language
+- **LLM (Large Language Model)** - the AI model that understands the question and plans the work
+- **LangGraph** - connects the agents in order and passes work between them (multi-agent orchestration)
+- **pandas** - Python library for working with table data
+- **SQL** - language used to query the data
+- **Plotly** - creates charts
+- **Streamlit** - the web screen where the user uploads a file and asks a question
+- **FastAPI (Fast Application Programming Interface)** - exposes the system as an API (Application Programming Interface)
 
 ## Key Features
 
-- Multi-agent orchestration — 5 agents, each with a clear role
-- Tool-calling — agents call SQL, Python and chart tools to do real work, not just chat
+- Multi-agent orchestration - 5 agents, each with a clear role
+- Tool-calling - agents call SQL, Python and chart tools to do real work, not just chat
 - Data quality check before the answer is shown
 - Reviewer check to reduce wrong answers
-- Evaluation — 5 fixed questions with pass / fail results
+- Evaluation - 5 fixed questions with pass / fail results
 - Works on any uploaded CSV file, not only the sample file
 
 ## Project Status
 
-In progress — built step by step.
+In progress - built step by step.
 
 ## Author
 
